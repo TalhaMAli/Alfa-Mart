@@ -41,7 +41,7 @@ def cart_detail(request):
             zipcode = form.cleaned_data['zipcode']
             place = form.cleaned_data['place']
 
-            order = checkout(request, first_name, last_name, email, phone, address, zipcode, place, cart.get_total_cost())
+            order = checkout(request, first_name, last_name, email, address, zipcode, place, phone, cart.get_total_cost())
 
             cart.clear()
 
