@@ -18,6 +18,6 @@ Then open http://127.0.0.1:8000. Add categories at `/admin/`, and sign up as a v
 
 For card payments, also set `STRIPE_PUB_KEY` and `STRIPE_SECRET_KEY` to your own Stripe test keys. For email, set `EMAIL_HOST_USER` and `EMAIL_HOST_PASSWORD`.
 
-## License
+## Licence
 
-MIT
+All rights reserved. You're welcome to read the code, but please ask before using it. See [LICENSE](LICENSE).
