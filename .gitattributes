@@ -1,2 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# Django admin files copied by collectstatic, not project code
+static/** linguist-vendored
