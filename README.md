@@ -2,6 +2,15 @@
 
 A multi-vendor e-commerce site built with Django. Vendors sign up, manage their own products and see their orders. Customers browse by category, search, and pay by card (Stripe) or cash on delivery.
 
+## Features
+
+- **Vendor accounts:** each vendor signs up, adds products and sees their own orders
+- **Shopping:** categories, search, cart and checkout
+- **Payments:** card through Stripe, or cash on delivery
+- **AI customer service chatbot:** answers shoppers on every page, through Tawk.to
+
+Built with Django, Bootstrap, Stripe and Tawk.to.
+
 ## Run it locally
 
 ```bash
