@@ -2,3 +2,5 @@
 * text=auto
 # Django admin files copied by collectstatic, not project code
 static/** linguist-vendored
+# Django templates: count the project by its Python code
+templates/** linguist-detectable=false
